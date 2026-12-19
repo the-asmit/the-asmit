@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="asmitnayan.me">
-<rect x="1" y="1" width="1198" height="88" rx="6" fill="#f4f1ea" stroke="#d9d4c7" stroke-width="1.5"/>
-<line x1="56" y1="45" x2="1144" y2="45" stroke="#d9d4c7" stroke-width="1"/>
-<circle cx="56" cy="45" r="5" fill="#0f8a5f"><animate attributeName="cx" values="56;1144;56" dur="10s" repeatCount="indefinite"/></circle>
-<rect x="450.0" y="30" width="300" height="30" fill="#f4f1ea"/><text x="600.0" y="51" text-anchor="middle" font-family="Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif" font-style="italic" font-size="19" fill="#141414">Asmit Nayan · <tspan fill="#0f8a5f">asmitnayan.me</tspan></text>
-</svg>
