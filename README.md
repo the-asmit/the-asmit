@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://asmitnayan.me">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=900&color=FF6A3D&center=true&vCenter=true&width=720&lines=I+build+agents+that+fix+production+errors;Go+and+Python+backends+that+stay+up;LLMOps+%C2%B7+MLOps+%C2%B7+AI+evaluation;Freelance+Agentic+AI+Developer+since+mid+2025" alt="I build agents that fix production errors">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=900&color=FF6A3D&center=true&vCenter=true&width=720&lines=I+build+agents+that+fix+production+errors;Go+and+Python+backends+that+stay+up;LLMOps+%C2%B7+RAG+%C2%B7+AI+evaluation;Freelance+Agentic+AI+Developer+since+mid+2025" alt="I build agents that fix production errors">
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 ## What I do
 
 <p align="center">
-  <img src="./assets/services.svg" width="100%" alt="Agentic AI systems, LLMOps and AI evaluation, MLOps, RAG and voice agents, backend and APIs, frontend, UI/UX and graphic design">
+  <img src="./assets/services.svg" width="100%" alt="Agentic AI systems, LLMOps and AI evaluation, RAG and voice agents, backend and APIs, frontend development, UI/UX and graphic design">
 </p>
 
 ## Featured work
