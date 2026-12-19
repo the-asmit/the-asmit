@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290" role="img" aria-label="Services: agentic AI systems, LLMOps and AI evaluation, MLOps, RAG and voice agents, backend and APIs, frontend, UI/UX and graphic design.">
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.00s" dur="0.5s" fill="freeze"/>
+<rect x="1.0" y="1" width="274.0" height="134" rx="12" fill="#111114" stroke="#26262b" stroke-width="1.2"/>
+<rect x="21.0" y="21" width="0" height="3" rx="1.5" fill="#ff6a3d"><animate attributeName="width" from="0" to="34" begin="0.35s" dur="0.5s" fill="freeze"/></rect>
+<text x="253.0" y="29" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6d6d68">01</text>
+<text x="21.0" y="59" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ededea">Agentic AI systems</text>
+<text x="21.0" y="89" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">Multi-step agents that do real</text>
+<text x="21.0" y="108" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">work and know their limits.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.15s" dur="0.5s" fill="freeze"/>
+<rect x="293.0" y="1" width="274.0" height="134" rx="12" fill="#111114" stroke="#26262b" stroke-width="1.2"/>
+<rect x="313.0" y="21" width="0" height="3" rx="1.5" fill="#ff6a3d"><animate attributeName="width" from="0" to="34" begin="0.50s" dur="0.5s" fill="freeze"/></rect>
+<text x="545.0" y="29" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6d6d68">02</text>
+<text x="313.0" y="59" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ededea">LLMOps and AI evaluation</text>
+<text x="313.0" y="89" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">LLM features in production,</text>
+<text x="313.0" y="108" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">traced, tested and kept healthy.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.30s" dur="0.5s" fill="freeze"/>
+<rect x="585.0" y="1" width="274.0" height="134" rx="12" fill="#111114" stroke="#26262b" stroke-width="1.2"/>
+<rect x="605.0" y="21" width="0" height="3" rx="1.5" fill="#ff6a3d"><animate attributeName="width" from="0" to="34" begin="0.65s" dur="0.5s" fill="freeze"/></rect>
+<text x="837.0" y="29" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6d6d68">03</text>
+<text x="605.0" y="59" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ededea">MLOps</text>
+<text x="605.0" y="89" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">Models that train, ship and get</text>
+<text x="605.0" y="108" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">watched like any other service.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.45s" dur="0.5s" fill="freeze"/>
+<rect x="1.0" y="153" width="274.0" height="134" rx="12" fill="#111114" stroke="#26262b" stroke-width="1.2"/>
+<rect x="21.0" y="173" width="0" height="3" rx="1.5" fill="#ff6a3d"><animate attributeName="width" from="0" to="34" begin="0.80s" dur="0.5s" fill="freeze"/></rect>
+<text x="253.0" y="181" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6d6d68">04</text>
+<text x="21.0" y="211" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ededea">RAG and voice agents</text>
+<text x="21.0" y="241" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">Answers grounded in your data,</text>
+<text x="21.0" y="260" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">and phone bots for helplines.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.60s" dur="0.5s" fill="freeze"/>
+<rect x="293.0" y="153" width="274.0" height="134" rx="12" fill="#111114" stroke="#26262b" stroke-width="1.2"/>
+<rect x="313.0" y="173" width="0" height="3" rx="1.5" fill="#ff6a3d"><animate attributeName="width" from="0" to="34" begin="0.95s" dur="0.5s" fill="freeze"/></rect>
+<text x="545.0" y="181" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6d6d68">05</text>
+<text x="313.0" y="211" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ededea">Backend and APIs</text>
+<text x="313.0" y="241" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">Fast, secure services in Python</text>
+<text x="313.0" y="260" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">or Go, with queues and auth.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.5s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.75s" dur="0.5s" fill="freeze"/>
+<rect x="585.0" y="153" width="274.0" height="134" rx="12" fill="#111114" stroke="#26262b" stroke-width="1.2"/>
+<rect x="605.0" y="173" width="0" height="3" rx="1.5" fill="#ff6a3d"><animate attributeName="width" from="0" to="34" begin="1.10s" dur="0.5s" fill="freeze"/></rect>
+<text x="837.0" y="181" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6d6d68">06</text>
+<text x="605.0" y="211" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ededea">Frontend, UI/UX and design</text>
+<text x="605.0" y="241" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">Interfaces that load fast, clear</text>
+<text x="605.0" y="260" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#a3a39d">flows, and visuals that explain.</text>
+</g>
+</svg>
