@@ -43,16 +43,6 @@ I'm a freelance Agentic AI Developer, working with clients since mid 2025. I bui
 **Cloud and tools**  
 <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=58A6FF" alt="Docker"> <img src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=58A6FF" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=58A6FF" alt="Linux"> <img src="https://img.shields.io/badge/Google%20Cloud-161B22?style=for-the-badge&logo=googlecloud&logoColor=58A6FF" alt="Google Cloud"> <img src="https://img.shields.io/badge/Supabase-161B22?style=for-the-badge&logo=supabase&logoColor=58A6FF" alt="Supabase"> <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=58A6FF" alt="Git">
 
-### 💼 Experience
-
-- **Freelance Agentic AI Developer** · independent · Mid 2025 – Present
-- **AI Engineering Instructor** · TeacherOn · Jul 2025 – Oct 2026
-- **Competitive Programming Lead** · GeeksforGeeks Student Chapter · Sep 2025 – Sep 2026
-
-### 🏆 Recognition
-
-Smart India Hackathon 2025 qualifier · EY Hackathon 6.0 · Amazon ML Summer School 2026
-
 ### 📈 GitHub stats
 
 <p align="center">
