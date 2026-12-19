@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://asmitnayan.me">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=900&color=FF6A3D&center=true&vCenter=true&width=720&lines=I+build+multi-agent+systems+that+plan%2C+act+and+ship;Go+and+Python+backends+that+stay+up;LLMOps+%C2%B7+RAG+%C2%B7+AI+evaluation;Freelance+Agentic+AI+Developer+since+mid+2025" alt="I build multi-agent systems that plan, act and ship">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=900&color=FF6A3D&center=true&vCenter=true&width=720&lines=I+build+multi-agent+systems+that+plan%2C+act+and+ship;Fast%2C+secure+backends+that+stay+up;LLMOps+%C2%B7+RAG+%C2%B7+AI+evaluation;Freelance+Agentic+AI+Developer+since+mid+2025" alt="I build multi-agent systems that plan, act and ship">
   </a>
 </p>
 
