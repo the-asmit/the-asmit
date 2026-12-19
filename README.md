@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://asmitnayan.me">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=900&color=FF6A3D&center=true&vCenter=true&width=720&lines=I+build+agents+that+fix+production+errors;Go+and+Python+backends+that+stay+up;LLMOps+%C2%B7+RAG+%C2%B7+AI+evaluation;Freelance+Agentic+AI+Developer+since+mid+2025" alt="I build agents that fix production errors">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=900&color=FF6A3D&center=true&vCenter=true&width=720&lines=I+build+multi-agent+systems+that+plan%2C+act+and+ship;Go+and+Python+backends+that+stay+up;LLMOps+%C2%B7+RAG+%C2%B7+AI+evaluation;Freelance+Agentic+AI+Developer+since+mid+2025" alt="I build multi-agent systems that plan, act and ship">
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 <br>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="whoami: Asmit Nayan, AI Engineer and Full Stack Developer. Freelance Agentic AI Developer since mid 2025, B.Tech CS at SRM IST Delhi-NCR, building agents that fix production errors.">
+  <img src="./assets/terminal.svg" width="100%" alt="whoami: Asmit Nayan, AI Engineer and Full Stack Developer. Freelance Agentic AI Developer since mid 2025, building multi-agent systems that plan, act and ship.">
 </p>
 
 ## What I do
@@ -142,7 +142,7 @@
   </tr>
   <tr>
     <td><img src="https://img.shields.io/badge/Sep_2025-Sep_2026-26262b?style=flat-square" alt="Sep 2025 to Sep 2026"></td>
-    <td><b>Competitive Programming Lead</b> · GeeksforGeeks Student Chapter, SRM IST<br><sub>10+ C++ problem sets for contests with 200+ participants. Mentored 15+ students in DSA.</sub></td>
+    <td><b>Competitive Programming Lead</b> · GeeksforGeeks Student Chapter<br><sub>10+ C++ problem sets for contests with 200+ participants. Mentored 15+ students in DSA.</sub></td>
   </tr>
 </table>
 
