@@ -153,7 +153,7 @@
 ## GitHub activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=the-asmit&show_icons=true&count_private=true&hide=stars,issues&hide_rank=true&hide_border=true&card_width=495&bg_color=0b0b0d&title_color=ff6a3d&icon_color=ff6a3d&text_color=ededea&custom_title=GitHub%20stats" alt="GitHub stats">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=the-asmit&show_icons=true&count_private=true&hide=stars,issues&show=prs_merged,reviews&include_all_commits=true&hide_rank=true&hide_border=true&card_width=495&bg_color=0b0b0d&title_color=ff6a3d&icon_color=ff6a3d&text_color=ededea&custom_title=GitHub%20stats" alt="GitHub stats">
   <img width="49%" src="https://streak-stats.demolab.com?user=the-asmit&hide_border=true&card_width=495&background=0b0b0d&ring=ff6a3d&fire=ff6a3d&currStreakNum=ededea&sideNums=ededea&currStreakLabel=ff6a3d&sideLabels=a3a39d&dates=6d6d68&stroke=26262b" alt="GitHub streak">
 </p>
 <p align="center">
