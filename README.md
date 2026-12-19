@@ -1,5 +1,5 @@
 <a href="https://asmitnayan.me">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0d,55:3a160c,100:ff6a3d&height=230&section=header&text=Asmit%20Nayan&fontSize=68&fontColor=ededea&fontAlignY=36&desc=AI%20Engineer%20and%20Full%20Stack%20Developer&descSize=19&descAlignY=57&animation=fadeIn" width="100%" alt="Asmit Nayan, AI Engineer and Full Stack Developer">
+  <img src="./assets/header.svg" width="100%" alt="Asmit Nayan, AI Engineer and Full Stack Developer">
 </a>
 
 <p align="center">
@@ -164,4 +164,4 @@
   Have a project in mind? <a href="mailto:asmitnayan@gmail.com"><b>asmitnayan@gmail.com</b></a> · <a href="https://asmitnayan.me"><b>asmitnayan.me</b></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6a3d,45:3a160c,100:0b0b0d&height=120&section=footer" width="100%" alt="">
+<a href="https://asmitnayan.me"><img src="./assets/footer.svg" width="100%" alt="asmitnayan.me"></a>
